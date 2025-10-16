@@ -1,6 +1,5 @@
 name: Validate source merge
 
-on:
 on: 
   pull_request:
     branches: [devel,stage,prod]
