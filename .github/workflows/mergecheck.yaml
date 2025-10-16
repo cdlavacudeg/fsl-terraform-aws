@@ -1,7 +1,8 @@
 name: Validate source merge
 
 on:
-  pullrequest:
+on: 
+  pull_request:
     branches: [devel,stage,prod]
 
 jobs:
